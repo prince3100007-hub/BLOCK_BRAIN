@@ -1,0 +1,9 @@
+{
+    "level": 1,
+    "difficulty": "Hard",
+    "category": "puzzle",
+    "question": "Find the hidden pattern...",
+    "options": ["A", "B", "C", "D"],
+    "answer": "B",
+    "hints": ["First hint", "second hint", "third hint"]
+}
